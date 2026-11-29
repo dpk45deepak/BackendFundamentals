@@ -1611,13 +1611,13 @@
     "id": "T269",
     "category": "Testing",
     "topic": "Stress testing",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T270",
     "category": "Testing",
     "topic": "Chaos testing",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T271",
