@@ -1647,13 +1647,13 @@
     "id": "T275",
     "category": "Testing",
     "topic": "Testing pyramid",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T276",
     "category": "Data Engineering Concepts",
     "topic": "ETL",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T277",
