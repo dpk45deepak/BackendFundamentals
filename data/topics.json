@@ -1671,13 +1671,13 @@
     "id": "T279",
     "category": "Data Engineering Concepts",
     "topic": "Batch processing",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T280",
     "category": "Data Engineering Concepts",
     "topic": "Stream processing",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T281",
