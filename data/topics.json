@@ -1695,13 +1695,13 @@
     "id": "T283",
     "category": "Data Engineering Concepts",
     "topic": "Data lakes",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T284",
     "category": "Data Engineering Concepts",
     "topic": "CDC (Change Data Capture)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T285",
