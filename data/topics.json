@@ -1719,13 +1719,13 @@
     "id": "T287",
     "category": "Data Engineering Concepts",
     "topic": "Apache Flink",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T288",
     "category": "Data Engineering Concepts",
     "topic": "Data partitioning",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T289",
