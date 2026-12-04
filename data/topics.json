@@ -1707,13 +1707,13 @@
     "id": "T285",
     "category": "Data Engineering Concepts",
     "topic": "Debezium",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T286",
     "category": "Data Engineering Concepts",
     "topic": "Apache Spark",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T287",
