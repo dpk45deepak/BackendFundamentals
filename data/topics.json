@@ -1743,13 +1743,13 @@
     "id": "T291",
     "category": "AI Backend",
     "topic": "Async inference",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T292",
     "category": "AI Backend",
     "topic": "Streaming responses",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T293",
