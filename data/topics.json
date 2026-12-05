@@ -1731,13 +1731,13 @@
     "id": "T289",
     "category": "Data Engineering Concepts",
     "topic": "PostgreSQL → CDC → Kafka → Spark/Flink → Data Warehouse",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T290",
     "category": "AI Backend",
     "topic": "Model serving",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T291",
