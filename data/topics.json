@@ -1803,13 +1803,13 @@
     "id": "T301",
     "category": "AI Backend",
     "topic": "Rate limiting for AI APIs",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T302",
     "category": "AI Backend",
     "topic": "GPU inference basics",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "id": "T303",
